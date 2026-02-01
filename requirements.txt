@@ -1,0 +1,8 @@
+apache-airflow==2.7.3
+apache-airflow-providers-apache-spark==4.3.0
+pyspark==3.4.1
+requests==2.31.0
+pandas==2.1.3
+elasticsearch==8.11.0
+python-dotenv==1.0.0
+lxml==4.9.3
